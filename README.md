@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Anchor-0A0A0A?style=for-the-badge&logo=anchor&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebSocket-333333?style=for-the-badge&logo=websocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+</p>
+
 # 🏦 Oracle Integration & Price Feed System  
 ### A Realistic Multi-Oracle Architecture for Perpetual Futures DEX  
 **Author:** Venkata Vamsi Krishna  
@@ -52,37 +63,33 @@ This system is the *single source of truth* for mark prices, funding rate calcul
 
 ## 📁 Project Structure
 
-## 📁 Project Structure
-
-```
 oracle_price_service_realistic/
 ├── anchor-program/
-│   ├── programs/
-│   │   └── oracle_integration/
-│   │       ├── Cargo.toml
-│   │       └── src/
-│   │           ├── lib.rs
-│   │           ├── instructions.rs
-│   │           └── state.rs
+│ ├── programs/
+│ │ └── oracle_integration/
+│ │ ├── Cargo.toml
+│ │ └── src/
+│ │ ├── lib.rs
+│ │ ├── instructions.rs
+│ │ └── state.rs
 │
 ├── backend/
-│   ├── Cargo.toml
-│   └── src/
-│       ├── main.rs
-│       └── oracle_manager.rs
+│ ├── Cargo.toml
+│ └── src/
+│ ├── main.rs
+│ └── oracle_manager.rs
 │
 ├── docs/
-│   ├── architecture.md
-│   ├── api.md
-│   ├── runbook.md
-│   └── video_script.md
+│ ├── architecture.md
+│ ├── api.md
+│ ├── runbook.md
+│ └── video_script.md
 │
 ├── infra/
-│   └── docker-compose.yml
+│ └── docker-compose.yml
 │
 ├── migrations/
-│   └── 001_create_tables.sql
+│ └── 001_create_tables.sql
 │
 ├── README.md
 └── .gitignore
-```
