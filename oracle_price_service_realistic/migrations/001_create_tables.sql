@@ -1,0 +1,2 @@
+
+CREATE TABLE price_history (id BIGSERIAL PRIMARY KEY, symbol TEXT NOT NULL, price NUMERIC(38,12) NOT NULL, confidence NUMERIC(38,12), source TEXT NOT NULL, expo INTEGER, timestamp BIGINT NOT NULL, created_at TIMESTAMPTZ DEFAULT now());
